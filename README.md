@@ -1,4 +1,4 @@
-Hi, I'm Yash, a cyber security analyst.
+Hi, I'm Yash, a cyber security analyst.\
 Leaving the doxa, building my own perspective.
 
 [Portfolio](https://deathesther.tech) · [Writeups](https://deathesther.tech/writeups/) · [LinkedIn](https://www.linkedin.com/in/yashadhikari7171/)
