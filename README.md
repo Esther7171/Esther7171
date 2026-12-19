@@ -1,20 +1,6 @@
-💀 Hey there! I'm Yash, a Cyber Security Analyst.
+Hi, I'm Yash, a cyber security analyst.
+Leaving the doxa, building my own perspective.
 
-🎮 Beyond Cyber: Playing FPS games to enhance strategic thinking, problem-solving, and teamwork.
+[Portfolio](https://deathesther.tech) · [Writeups](https://deathesther.tech/writeups/) · [LinkedIn](https://www.linkedin.com/in/yashadhikari7171/)
 
-⚡ Goal: Evolving into an elite cybersecurity expert, always hungry to learn more.
-
-🤔 Fun Fact: I’m still existing. 😊
-
-💡 Pro Tip: If AI helps you, but you still can’t find a better way, feel free to ask me.
-
-## Socials:
-<p align="left"><a href="https://www.linkedin.com/in/yashadhikari7171/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="inkedin.com/in/yashadhikari" height="30" width="40" /></a>
-<a href="https://tryhackme.com/r/p/Deathesther" target="blank"><img align="center" src="https://assets.tryhackme.com/img/logo/tryhackme_logo_full.svg" alt="TryHackMe" height="30" width="60" /></a>
-<a href="https://deathesther.medium.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@deathesther.medium.com" height="30" width="40" /></a>
-</p>
-
-##  Badges
-<img src="https://github.com/user-attachments/assets/42ced0ee-b9ae-4735-a520-24f34bb86bbd" height="110" alt="https://tryhackme.com/p/Deathesther">[<img alt="league-diamond" src="https://github.com/user-attachments/assets/e3005450-2d10-4311-869d-fe7a095449e4" height="120">](https://tryhackme.com/Deathesther/badges/diamond-league?utm_campaign=social_share&utm_medium=social&utm_content=badge&utm_source=copy&sharerId=64da43943e91b18630cea7d1)
-</img>[<img alt="league-saphire" src="https://github.com/user-attachments/assets/b8b89247-7219-423f-8281-bc159b74a7a4" height="120">](https://tryhackme.com/Deathesther/badges/sapphire-league?utm_campaign=social_share&utm_medium=social&utm_content=badge&utm_source=copy&sharerId=64da43943e91b18630cea7d1)<img src="https://assets.tryhackme.com/img/badges/owasptop10.svg" height="120"></img>[<img  alt="streak750" src="https://github.com/user-attachments/assets/121a6fd7-0108-47c1-ba91-bd18551c864a" height="120"></img>](https://tryhackme.com/Deathesther/badges/750-day-streak?utm_campaign=social_share&utm_medium=social&utm_content=badge&utm_source=copy&sharerId=64da43943e91b18630cea7d1)
-
+<img src="https://github.com/user-attachments/assets/42ced0ee-b9ae-4735-a520-24f34bb86bbd" height="70" alt="CEH Certified"> <img src="https://github.com/user-attachments/assets/b8b89247-7219-423f-8281-bc159b74a7a4" height="70" alt="TryHackMe Sapphire League">
